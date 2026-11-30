@@ -1,0 +1,25 @@
+# 8. Registro de versiones y hoja de ruta
+
+## 8.1 Versiones del software
+
+| Versión | Fecha | Cambios principales |
+|---|---|---|
+| 0.1.0 | 30/11/2026 | Primera versión: motor de cotejo, interfaz de escritorio, recorte de fichas, base 1:N, informe PDF, evaluación por lote, ejecutable de Windows. Validación piloto con 10 personas |
+
+El detalle técnico está en `CHANGELOG.md`, en el repositorio del software.
+
+## 8.2 Versiones de esta documentación
+
+| Versión | Fecha | Cambios |
+|---|---|---|
+| 1.0 | 30/11/2026 | Documentación inicial: narrativa funcional, requisitos, arquitectura, manual, validación, política de datos, glosario |
+
+## 8.3 Hoja de ruta
+
+| Versión | Objetivo | Contenido previsto |
+|---|---|---|
+| 0.2 | **Latentes** | Marcado, edición y borrado manual de minucias por el perito; búsqueda con las minucias marcadas; recorte y rotación de la latente en la interfaz |
+| 0.3 | **Calibración** | Validación con 100 personas y 200 latentes; umbrales calibrados; curva DET en la pestaña *Evaluación* |
+| 0.4 | **Trazabilidad** | Registro de auditoría (usuario, acción, fecha, hash); informe de búsqueda 1:N en PDF; firma del informe |
+| 0.5 | **Escala** | Prefiltrado por clasificación (presilla, verticilo, arco) para bases grandes; importación por lotes |
+| 1.0 | **Versión estable** | Manual definitivo, informe de validación completo, instalador firmado |
