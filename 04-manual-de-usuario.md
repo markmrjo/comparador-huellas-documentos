@@ -1,9 +1,10 @@
 # 4. Manual de usuario
 
 ## 4.1 Instalación
-1. En el repositorio `comparador-huellas`, abrir **Actions → Pruebas y ejecutable Windows**, entrar en la última
-   ejecución correcta (✓ verde) y descargar **ComparadorHuellas-windows** en *Artifacts*.
-   Si hay una versión publicada, también se puede descargar desde **Releases**.
+1. En el repositorio `comparador-huellas`, abrir **Releases** (columna derecha) y descargar
+   `ComparadorHuellas-windows.zip` de la última versión.
+   *Publicar una versión nueva:* **Releases → Draft a new release → Choose a tag** (escribir por ejemplo `v0.1.1`,
+   *Create new tag*) **→ Publish release**. En unos minutos GitHub Actions compila y adjunta el ZIP.
 2. Descomprimir en una carpeta local (por ejemplo `C:\ComparadorHuellas`).
 3. Abrir `ComparadorHuellas.exe`. La primera vez Windows puede mostrar *"Windows protegió su PC"*:
    elegir **Más información → Ejecutar de todas formas** (el ejecutable no está firmado digitalmente).
