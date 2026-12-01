@@ -4,6 +4,7 @@
 
 | Versión | Fecha | Cambios principales |
 |---|---|---|
+| 0.1.1 | 01/12/2026 | Corrección: la aplicación se cerraba al cargar una imagen (actualización de la interfaz desde un hilo secundario). Prueba automática de la interfaz |
 | 0.1.0 | 30/11/2026 | Primera versión: motor de cotejo, interfaz de escritorio, recorte de fichas, base 1:N, informe PDF, evaluación por lote, ejecutable de Windows. Validación piloto con 10 personas |
 
 El detalle técnico está en `CHANGELOG.md`, en el repositorio del software.
