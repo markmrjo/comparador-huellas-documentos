@@ -28,8 +28,10 @@ a 500 ppi, 1 cm equivale a unos 197 píxeles.
 2. **Huella 2 — indubitada / candidato**: ídem.
 3. Debajo de cada huella se muestra la cantidad de minucias y la **calidad** (porcentaje de la huella con crestas
    nítidas). Por debajo del 40 % aparece **⚠ baja calidad**.
-4. Presionar **COTEJAR**.
-5. Lectura del gráfico:
+4. **Tipo fundamental**: debajo de cada huella aparece el tipo sugerido (por ejemplo *Presilla externa (E / 3)*) con su
+   motivo. Confirmarlo o corregirlo en el selector. Si los tipos asignados no coinciden, se muestra un aviso en rojo.
+5. Presionar **COTEJAR**.
+6. Lectura del gráfico:
 
 | Símbolo | Significado |
 |---|---|
@@ -41,26 +43,34 @@ a 500 ppi, 1 cm equivale a unos 197 píxeles.
 | ◯ magenta **N** | Núcleo |
 | △ naranja **D** | Delta |
 
-6. Casillas **Mostrar**: activar o desactivar cada capa. Barra superior: 🏠 vista inicial, ✥ desplazar, 🔍 zoom, 💾 guardar.
-7. **Resultado**: puntaje (verde ≥ 45, amarillo 30–45, gris < 30, como referencia provisoria), minucias coincidentes,
+7. Casillas **Mostrar**: activar o desactivar cada capa. Barra superior: 🏠 vista inicial, ✥ desplazar, 🔍 zoom, 💾 guardar.
+8. **Resultado**: puntaje (verde ≥ 45, amarillo 30–45, gris < 30, como referencia provisoria), minucias coincidentes,
    concordancia de orientación y de núcleo/delta, rotación.
-8. **Informe**: completar referencia (causa o legajo), operador y observaciones, y luego **Exportar PDF…**.
-   El PDF incluye el hash SHA-256 de ambos archivos, los parámetros, la figura y la tabla de minucias correspondientes.
-9. **Ver etapas**: muestra segmentación, orientación, realce y esqueleto (útil para explicar el procedimiento).
+9. **Informe**: completar referencia (causa o legajo), operador y observaciones, y luego **Exportar PDF…**.
+   El PDF incluye el hash SHA-256 de ambos archivos, el tipo fundamental (y si lo asignó el perito), los parámetros,
+   la figura y la tabla de minucias correspondientes.
+10. **Ver etapas**: muestra segmentación, orientación, realce y esqueleto (útil para explicar el procedimiento).
 
 ## 4.4 Pestaña *Fichas decadactilares*
 1. **Abrir ficha escaneada…**. Si el nombre sigue el formato `P-3-A`, el código y la ficha se completan solos.
 2. Verificar que los 10 recortes estén en el orden correcto (fila superior D1–D5, inferior D6–D10).
    Si aparece un aviso en rojo, revisar la ficha.
-3. **Guardar recortes en carpeta…** o **Agregar los 10 dedos a la base** (requiere tener una base abierta).
+3. Debajo de cada dedo aparece el **tipo fundamental sugerido**. Revisarlos y corregirlos: arriba se actualiza la
+   **fórmula dactiloscópica** (letra en los pulgares, número en los demás dedos; `?` = sin clasificar).
+4. **Guardar recortes en carpeta…** o **Agregar los 10 dedos a la base** (requiere tener una base abierta). La base
+   registra si cada tipo fue confirmado o corregido por el perito.
 
 ## 4.5 Pestaña *Base y búsqueda 1:N*
 1. **Nueva base…** crea un archivo `.db`; **Abrir base…** abre uno existente. La última base se abre sola al iniciar.
 2. **Agregar imágenes…**: selección múltiple de recortes; con nombres `P03_D07_A.png`, el código, el dedo y la ficha se completan solos.
    Las calidades bajas aparecen en rojo.
-3. **Buscar huella en la base…**: elegir la imagen e indicar *Resolución* y la cantidad de *Candidatos*.
-4. La tabla muestra los candidatos ordenados. **Doble clic** abre el par en *Cotejo 1:1*.
-5. **Eliminar seleccionado** borra registros (pide confirmación).
+3. **Asignar tipo fundamental…**: seleccionar uno o varios registros y elegir el tipo. En la tabla, los tipos
+   sugeridos (no confirmados) aparecen en gris con la leyenda *(sugerido)*.
+4. **Buscar huella en la base…**: elegir la imagen e indicar *Resolución*, *Tipo fundamental* del rastro y la cantidad de
+   *Candidatos*. Con un tipo elegido solo se coteja contra ese tipo y contra los registros sin clasificar.
+   Si hay dudas sobre el tipo del rastro, dejar *Todos (sin filtrar)*.
+5. La tabla muestra los candidatos ordenados. **Doble clic** abre el par en *Cotejo 1:1*.
+6. **Eliminar seleccionado** borra registros (pide confirmación).
 
 > Respaldar periódicamente el archivo `.db`: contiene datos biométricos y debe guardarse como tal.
 

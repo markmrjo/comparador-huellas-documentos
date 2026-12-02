@@ -84,9 +84,16 @@ misma persona.
   distorsión del rastro. **Conclusión:** en latentes el sistema sirve para ordenar candidatos, y requiere
   el marcado manual de minucias (previsto para v0.2) para un puntaje confiable.
 
-## 5.5 Historial de validaciones
+## 5.5 Sugerencia automática del tipo fundamental (v0.2.0)
+Sobre las 200 impresiones del piloto: hubo sugerencia en el 66 % de los pares A/B; cuando la hubo en ambas fichas
+del mismo dedo, coincidió en el **88 %** (58 de 66). La distribución es coherente con la esperada: presillas externas
+en la mano derecha e internas en la izquierda. Las discordancias se dieron sobre todo en arcos (regla débil) y en
+impresiones parciales. La sugerencia es una ayuda: la clasificación la confirma el perito.
+
+## 5.6 Historial de validaciones
 
 | Fecha | Versión | Muestra | Acierto 1:N (1.er puesto) | Umbral sin falsos | Observaciones |
 |---|---|---|---|---|---|
 | 30/11/2026 | 0.1.0 | 10 personas × 2 fichas | 83 % (96 % con calidad ≥ 40 %) | 44 | Piloto inicial |
+| 02/12/2026 | 0.2.0 | Igual | 83 % (sin cambios en el cotejo) | 44 | Sugerencia de tipo fundamental: concordancia A/B 88 % |
 | 02/12/2026 | 0.1.2 | Igual + 1 latente (L01) | 83 % (sin cambios) | 44 | L01, identificada por el perito con P02 dedo 2: puesto 2 → **puesto 1**, puntaje 22,9 (7 minucias) |

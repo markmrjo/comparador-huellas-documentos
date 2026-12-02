@@ -11,11 +11,13 @@ flowchart LR
         REC["Recorte de fichas<br/>recorte.py"]
         BASE["Base 1:N<br/>base.py"]
         INF["Informe PDF<br/>informe.py"]
+        CLA["Tipo fundamental<br/>clasificacion.py"]
         LOTE["Evaluación<br/>lote.py"]
         GRAF["Gráficos<br/>graficos.py"]
         DB[("huellas.db<br/>SQLite")]
     end
-    GUI --> MOTOR & REC & BASE & INF & LOTE & GRAF
+    GUI --> MOTOR & REC & BASE & INF & LOTE & GRAF & CLA
+    BASE --> CLA
     CLI --> MOTOR & REC & BASE & INF & LOTE
     BASE --> MOTOR
     BASE <--> DB
@@ -26,6 +28,7 @@ flowchart LR
 | Módulo | Responsabilidad |
 |---|---|
 | `motor.py` | Procesamiento de imagen y cotejo. Sin dependencias de interfaz |
+| `clasificacion.py` | Tipo fundamental (Vucetich): símbolos, fórmula dactiloscópica y sugerencia automática |
 | `graficos.py` | Figuras (matplotlib orientado a objetos): cotejo y etapas |
 | `recorte.py` | Detección y recorte de los 10 dedos de una ficha |
 | `base.py` | Base SQLite: alta, baja, listado, carga de plantillas, búsqueda 1:N |
@@ -75,7 +78,23 @@ flowchart TD
    Las minucias determinan el puntaje; la orientación y el núcleo/delta solo lo modulan. Así, dos dibujos
    parecidos de dedos distintos no suman por sí solos.
 
-## 3.4 Modelo de datos (SQLite)
+## 3.4 Tipo fundamental (Vucetich)
+
+| Tipo | Pulgar | Otros dedos | Regla de la sugerencia automática |
+|---|---|---|---|
+| Arco | A | 1 | Sin núcleo ni delta en una impresión amplia y nítida |
+| Presilla interna | I | 2 | 1 núcleo y 1 delta a la **derecha** del observador |
+| Presilla externa | E | 3 | 1 núcleo y 1 delta a la **izquierda** del observador |
+| Verticilo | V | 4 | 2 núcleos o 2 deltas |
+| Cicatriz / no clasificable | X | X | Solo manual |
+| Amputación | 0 | 0 | Solo manual |
+| Indeterminado | ? | ? | Datos insuficientes (por ejemplo, núcleo sin delta visible) |
+
+La sugerencia depende de la detección de puntos singulares y **no** reemplaza la clasificación del perito.
+Fórmula dactiloscópica: mano derecha (D1–D5) / mano izquierda (D6–D10). Ejemplo: `V 2 3 2 2 / I 2 2 3 1`.
+Filtro 1:N: se cotejan los registros del tipo indicado y los que no tienen tipo, para no perder candidatos por falta de clasificación.
+
+## 3.5 Modelo de datos (SQLite)
 
 ```mermaid
 erDiagram
@@ -91,6 +110,8 @@ erDiagram
         int n_minucias
         blob plantilla "npz: minucias, singulares, orientación, coherencia, máscara"
         blob imagen "PNG procesado a 500 ppi"
+        text tipo "tipo fundamental: A, I, E, V, X, 0 o vacío"
+        text tipo_origen "perito o sugerido"
     }
     INFO {
         text clave PK
@@ -98,7 +119,7 @@ erDiagram
     }
 ```
 
-## 3.5 Decisiones de diseño
+## 3.6 Decisiones de diseño
 
 | Decisión | Motivo |
 |---|---|
@@ -109,7 +130,7 @@ erDiagram
 | matplotlib orientado a objetos | El mismo gráfico sirve para la interfaz, la imagen y el PDF |
 | Pruebas con huellas sintéticas | El repositorio no contiene datos reales |
 
-## 3.6 Compilación y versiones
+## 3.7 Compilación y versiones
 - Cada push a `main` ejecuta las pruebas y genera `ComparadorHuellas-windows.zip` (GitHub Actions, Windows).
 - Una etiqueta `vX.Y.Z` publica además una *Release* con el ejecutable.
 - Versionado semántico: MAYOR (cambia el formato de la base o los puntajes de forma incompatible),

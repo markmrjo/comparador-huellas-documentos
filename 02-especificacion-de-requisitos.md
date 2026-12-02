@@ -1,6 +1,6 @@
 # 2. Especificación de requisitos
 
-Prioridad: **A** = imprescindible, **M** = importante, **B** = deseable. Estado según la versión 0.1.0.
+Prioridad: **A** = imprescindible, **M** = importante, **B** = deseable. Estado según la versión 0.2.0.
 
 ## 2.1 Requisitos funcionales
 
@@ -24,7 +24,12 @@ Prioridad: **A** = imprescindible, **M** = importante, **B** = deseable. Estado 
 | RF-16 | Evaluación por lote: matriz, histograma, umbral provisorio y acierto 1:N | M | ✅ |
 | RF-17 | Ver las etapas de procesamiento (segmentación, orientación, realce, esqueleto) | B | ✅ |
 | RF-18 | Uso por línea de comandos | B | ✅ |
-| RF-19 | Marcado y edición manual de minucias por el perito | A | ⏳ v0.2 |
+| RF-23 | Asignar el tipo fundamental (Vucetich: A/I/E/V, X, 0, indeterminado) a dubitados e indubitados | A | ✅ v0.2.0 |
+| RF-24 | Sugerir automáticamente el tipo fundamental y registrar si lo asignó el perito o fue sugerido | M | ✅ v0.2.0 |
+| RF-25 | Mostrar la fórmula dactiloscópica de cada ficha (letra en pulgares, número en los demás dedos) | M | ✅ v0.2.0 |
+| RF-26 | Filtrar la búsqueda 1:N por tipo fundamental, incluyendo siempre los registros sin clasificar | M | ✅ v0.2.0 |
+| RF-27 | Avisar en el cotejo cuando los tipos fundamentales asignados no coinciden | M | ✅ v0.2.0 |
+| RF-19 | Marcado y edición manual de minucias por el perito | A | ⏳ v0.3 |
 | RF-20 | Registro de auditoría (quién, qué y cuándo) | M | ⏳ |
 | RF-21 | Importación y exportación ANSI/NIST-ITL y WSQ | B | ⏳ |
 | RF-22 | Impresiones palmares | B | ⏳ |

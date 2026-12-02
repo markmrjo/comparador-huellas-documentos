@@ -1,7 +1,7 @@
 # 1. Narrativa funcional
 
 **Proyecto:** Comparador de Huellas — comparador automático de huellas dactilares tipo AFIS
-**Versión del documento:** 1.0 (corresponde al software v0.1.0)
+**Versión del documento:** 1.1 (corresponde al software v0.2.0)
 **Fecha:** 30/11/2026
 **Autor:** Marcos Nicolás Molina Rojo — Lic. en Criminalística, Sección Papiloscopía y Rastros
 
@@ -52,6 +52,7 @@ disponibles para tareas de apoyo, capacitación o investigación. Este proyecto 
 3. El panel de resultados informa el puntaje (0–100), la cantidad de minucias coincidentes, la concordancia de la
    orientación de crestas y de núcleo/delta, la rotación detectada y la calidad de cada impresión.
 4. Si alguna impresión tiene baja calidad, el sistema lo advierte.
+4 bis. El sistema sugiere el **tipo fundamental** de cada huella (Vucetich); el perito lo confirma o corrige. Si los tipos asignados no coinciden, se muestra un aviso.
 5. El perito completa referencia, operador y observaciones, y exporta el **informe PDF**.
 6. El perito realiza su propio análisis ACE-V; el informe automático es un antecedente de apoyo.
 
@@ -60,10 +61,12 @@ disponibles para tareas de apoyo, capacitación o investigación. Este proyecto 
 2. En la pestaña **Fichas decadactilares** abre el archivo; el sistema detecta y ordena los 10 dedos (D1–D10),
    aunque la grilla esté corrida o inclinada.
 3. Verifica visualmente el orden, asigna un **código de persona** (sin datos personales) y la ficha (A, B…).
+   Revisa el **tipo fundamental** sugerido de cada dedo y la **fórmula dactiloscópica** resultante.
 4. Presiona **Agregar los 10 dedos a la base**. Cada registro guarda la plantilla, la imagen y el hash de la ficha.
 
 ### Escenario C — Búsqueda 1:N
-1. En **Base y búsqueda 1:N** el perito abre la base y presiona **Buscar huella en la base…**.
+1. En **Base y búsqueda 1:N** el perito abre la base, indica opcionalmente el **tipo fundamental** del rastro (para buscar solo
+   en ese tipo y en los registros sin clasificar) y presiona **Buscar huella en la base…**.
 2. El sistema coteja la huella contra todos los registros y muestra los N mejores candidatos
    (puesto, código, dedo, ficha, puntaje, minucias coincidentes, orientación).
 3. Con doble clic sobre un candidato, el par se abre en **Cotejo 1:1** para su revisión detallada e informe.
@@ -88,10 +91,11 @@ disponibles para tareas de apoyo, capacitación o investigación. Este proyecto 
 | Calidad | Porcentaje de la huella con crestas nítidas |
 | Cotejo | Compara la geometría local de cada minucia con sus vecinas, alinea ambas huellas (rotación y desplazamiento), cuenta las minucias coincidentes y verifica la concordancia de la orientación de crestas y de núcleo/delta |
 
-## 1.6 Alcance de la versión 0.1.0
+## 1.6 Alcance
 
-**Incluido:** cotejo 1:1, recorte de fichas, base local y búsqueda 1:N, informe PDF, evaluación por lote,
-aviso de baja calidad, ejecutable de Windows.
+**Incluido (v0.2.0):** cotejo 1:1, recorte de fichas, base local y búsqueda 1:N, informe PDF, evaluación por lote,
+aviso de baja calidad, tipo fundamental (Vucetich) con sugerencia automática, fórmula dactiloscópica, filtro por tipo,
+ejecutable de Windows.
 
 **No incluido (versiones futuras):** marcado manual de minucias por el perito (para latentes de baja calidad),
 impresiones palmares, formatos ANSI/NIST-ITL y WSQ, control de usuarios y registro de auditoría, comparación
