@@ -4,7 +4,7 @@ Documentación del proyecto **Comparador de Huellas**, un comparador automático
 de uso local. El código está en el repositorio [`comparador-huellas`](https://github.com/markmrjo/comparador-huellas).
 
 **Autor:** Marcos Nicolás Molina Rojo — Lic. en Criminalística
-**Versión de la documentación:** 1.0 · **Software:** v0.1.1 · **Fecha:** 01/12/2026
+**Versión de la documentación:** 1.0 · **Software:** v0.1.2 · **Fecha:** 02/12/2026
 
 ![Interfaz de cotejo (huellas sintéticas)](img/interfaz-cotejo.png)
 

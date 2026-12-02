@@ -50,7 +50,8 @@ flowchart TD
     H --> I[Filtros: borde, coherencia < 0,45,<br/>ramas cortas, pares muy próximos]
     I --> J[Descriptor local: 6 vecinas<br/>distancia, ángulo relativo, dirección relativa]
     D --> K[Índice de Poincaré: +½ núcleo, −½ delta, +1 verticilo]
-    K --> L[Confiabilidad: coherencia en anillo ≥ 0,45, máx. 3 por tipo]
+    K --> L[Confiabilidad: coherencia en anillo ≥ 0,45]
+    L --> L2[Reglas: descartar dipolos núcleo-delta < 45 px;<br/>máx. 2 núcleos próximos; deltas ≤ núcleos, a 40–330 px del núcleo]
     D --> M[Calidad = % de la huella con coherencia > 0,6]
 ```
 

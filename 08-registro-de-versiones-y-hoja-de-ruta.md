@@ -4,6 +4,7 @@
 
 | Versión | Fecha | Cambios principales |
 |---|---|---|
+| 0.1.2 | 02/12/2026 | Depuración de núcleos y deltas falsos con reglas dactiloscópicas (dipolos, cantidad y distancia) |
 | 0.1.1 | 01/12/2026 | Corrección: la aplicación se cerraba al cargar una imagen (actualización de la interfaz desde un hilo secundario). Prueba automática de la interfaz |
 | 0.1.0 | 30/11/2026 | Primera versión: motor de cotejo, interfaz de escritorio, recorte de fichas, base 1:N, informe PDF, evaluación por lote, ejecutable de Windows. Validación piloto con 10 personas |
 
@@ -19,7 +20,7 @@ El detalle técnico está en `CHANGELOG.md`, en el repositorio del software.
 
 | Versión | Objetivo | Contenido previsto |
 |---|---|---|
-| 0.2 | **Latentes** | Marcado, edición y borrado manual de minucias por el perito; búsqueda con las minucias marcadas; recorte y rotación de la latente en la interfaz |
+| 0.2 | **Latentes** | Edición manual: agregar, borrar y mover minucias; marcar núcleo y delta; pintar zonas a excluir (empastes, cicatrices, verrugas). Herramienta *Preparar latente* (invertir, rotar, escala por testigo métrico o por distancia entre crestas, espejo). Búsqueda con las minucias editadas |
 | 0.3 | **Calibración** | Validación con 100 personas y 200 latentes; umbrales calibrados; curva DET en la pestaña *Evaluación* |
 | 0.4 | **Trazabilidad** | Registro de auditoría (usuario, acción, fecha, hash); informe de búsqueda 1:N en PDF; firma del informe |
 | 0.5 | **Escala** | Prefiltrado por clasificación (presilla, verticilo, arco) para bases grandes; importación por lotes |

@@ -74,8 +74,19 @@ misma persona.
 4. El piloto no alcanza para estimar tasas de error con validez estadística: se requiere la etapa de calibración
    (100 personas y latentes con autor conocido).
 
-## 5.4 Historial de validaciones
+## 5.4 Primera latente de prueba (L01)
+- Rastro revelado con polvo fluorescente y fotografiado bajo luz forense, **sin testigo métrico**. La escala se
+  estimó por la distancia entre crestas (≈ 445 ppi) y la imagen se llevó al equivalente de 500 ppi, invertida y rotada.
+- Calidad 52 %, 43 minucias, presilla (1 núcleo, 1 delta).
+- El perito identificó el rastro con **P02 dedo 2**. El sistema lo ubicó en el puesto 2 (v0.1.1) y en el puesto 1 (v0.1.2),
+  pero con un puntaje bajo (22,9), dentro del rango de dedos distintos: la coincidencia automática es débil.
+- Causas: minucias falsas por las partículas del polvo y los empastes; posible error de escala (sin testigo);
+  distorsión del rastro. **Conclusión:** en latentes el sistema sirve para ordenar candidatos, y requiere
+  el marcado manual de minucias (previsto para v0.2) para un puntaje confiable.
+
+## 5.5 Historial de validaciones
 
 | Fecha | Versión | Muestra | Acierto 1:N (1.er puesto) | Umbral sin falsos | Observaciones |
 |---|---|---|---|---|---|
 | 30/11/2026 | 0.1.0 | 10 personas × 2 fichas | 83 % (96 % con calidad ≥ 40 %) | 44 | Piloto inicial |
+| 02/12/2026 | 0.1.2 | Igual + 1 latente (L01) | 83 % (sin cambios) | 44 | L01, identificada por el perito con P02 dedo 2: puesto 2 → **puesto 1**, puntaje 22,9 (7 minucias) |
